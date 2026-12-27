@@ -35,8 +35,9 @@
 - Threads: https://www.threads.com/@agentcrew.kr
 - Instagram: https://www.instagram.com/agentcrew.kr
 - GitHub: https://github.com/AgentCrewKorea
+- 이메일: [contact@agentcrew.kr](mailto:contact@agentcrew.kr)
 
-문의·오류 제보·데이터 삭제 요청은 Threads, Instagram, GitHub 중 편한 곳으로 보내 주세요.
+문의·오류 제보·데이터 삭제 요청은 Threads, Instagram, GitHub, 이메일 중 편한 곳으로 보내 주세요.
 
 ## 공개 저장소
 
